@@ -1,0 +1,14 @@
+{
+ "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": {
+  "name": "TRUMP / USDC",
+  "verdict": "FLAG",
+  "reason_ids": [
+   "holder_concentration"
+  ]
+ },
+ "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
+  "name": "USELESS / SOL",
+  "verdict": "PASS",
+  "reason_ids": []
+ }
+}

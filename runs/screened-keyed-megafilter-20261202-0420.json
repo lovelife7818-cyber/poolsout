@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-02T04:20:22.779455+00:00",
+  "network": "solana",
+  "pools": [
+    {
+      "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "name": "BUFFETT / BRK.Bx",
+      "dex_id": "pumpswap",
+      "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 32661.869,
+      "volume_usd_h24": 5696646.37839792,
+      "txns_h24": 80418,
+      "buyers_h24": 9403,
+      "age_hours": 5.2346609597222225
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 638902.3126,
+      "volume_usd_h24": 10347196.3709431,
+      "txns_h24": 79358,
+      "buyers_h24": 9873,
+      "age_hours": 1346.5979942930555
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "name": "Warren / BRK.Bx",
+      "dex_id": "raydium",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 134157.759,
+      "volume_usd_h24": 4766619.69233609,
+      "txns_h24": 70451,
+      "buyers_h24": 10482,
+      "age_hours": 5.043827626388889
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "dex_id": "meteora",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "holder_concentration",
+          "message": "Top 10 holders control 88.0% of supply (limit 50%)."
+        }
+      ],
+      "liquidity_usd": 3718151.5927,
+      "volume_usd_h24": 9445030.63769921,
+      "txns_h24": 24482,
+      "buyers_h24": 1330,
+      "age_hours": 16389.44021651528
+    },
+    {
+      "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "name": "BUFFETTCOIN / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 15891.2328,
+      "volume_usd_h24": 4534823.34591794,
+      "txns_h24": 77219,
+      "buyers_h24": 8109,
+      "age_hours": 5.297994293055556
+    },
+    {
+      "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "name": "BRK.Bx / SOL",
+      "dex_id": "meteora",
+      "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "holder_concentration",
+          "message": "Top 10 holders control 94.8% of supply (limit 50%)."
+        }
+      ],
+      "liquidity_usd": 338528.4175,
+      "volume_usd_h24": 8957016.55880121,
+      "txns_h24": 130819,
+      "buyers_h24": 8611,
+      "age_hours": 2073.107160959722
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "dex_id": "meteora",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 382951.5235,
+      "volume_usd_h24": 6741027.89031897,
+      "txns_h24": 87358,
+      "buyers_h24": 9870,
+      "age_hours": 2681.4785498486112
+    },
+    {
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "dex_id": "raydium",
+      "base_token_address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 2651958.4528,
+      "volume_usd_h24": 1745226.42383119,
+      "txns_h24": 15049,
+      "buyers_h24": 2025,
+      "age_hours": 5164.2857720708325
+    }
+  ]
+}

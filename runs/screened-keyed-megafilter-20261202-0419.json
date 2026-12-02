@@ -1,0 +1,336 @@
+{
+  "generated_at": "2026-12-02T04:19:43.204938+00:00",
+  "network": "solana",
+  "pools": [
+    {
+      "pool_address": "0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
+      "name": "Fortnite2 / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x500d648ff468178111a40ed71e3263b50eac2d14",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 292437.9673,
+      "volume_usd_h24": 2943776.88653834,
+      "txns_h24": 3032,
+      "buyers_h24": 228,
+      "age_hours": 44.89561248277778
+    },
+    {
+      "pool_address": "0x63da3950dc9abe4223e3518f514d520dfb1e5ff70836365bc3869e4c9bcc7793",
+      "name": "GROKTIMUS / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x163dc10445f9c5187c7ddf1c16c7a27c99d08001",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 178220.6303,
+      "volume_usd_h24": 1410160.49687461,
+      "txns_h24": 1593,
+      "buyers_h24": 219,
+      "age_hours": 38.24227914944445
+    },
+    {
+      "pool_address": "0x294e5e3fc045ed937a974769743739eab011fa207eb6f23a6510f338da415a9e",
+      "name": "WOJACK / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 348055.555,
+      "volume_usd_h24": 2032705.83967843,
+      "txns_h24": 1234,
+      "buyers_h24": 207,
+      "age_hours": 259.5889458161111
+    },
+    {
+      "pool_address": "0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a",
+      "name": "SP / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x8bb6aa42be6551d9843ce3f4ec5297b6c0d9179c",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 157484.173,
+      "volume_usd_h24": 536611.603756343,
+      "txns_h24": 1018,
+      "buyers_h24": 370,
+      "age_hours": 831.9822791494445
+    },
+    {
+      "pool_address": "0x2ad7980b3bde6f28a438aeea84ae25f2639084247a566030db8488c7615ac1bf",
+      "name": "CLAUDIA / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x600225fc4741929e39fbafed7c9de8fa2aeafb1e",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 193803.837,
+      "volume_usd_h24": 611819.471397946,
+      "txns_h24": 573,
+      "buyers_h24": 261,
+      "age_hours": 4.255612482777778
+    },
+    {
+      "pool_address": "0x0c771f097eb7a6ad02eeeb0e08d325bb9af023bf3c547befd0c8c0ac351b700d",
+      "name": "INFINITE / ETH",
+      "dex_id": "uniswap-v4-ethereum",
+      "base_token_address": "0x2b6b8877e5a8de0dd75b7d129f0caca8aacc18ea",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 274886.0499,
+      "volume_usd_h24": 3006268.8131333,
+      "txns_h24": 3648,
+      "buyers_h24": 1856,
+      "age_hours": 21.125612482777775
+    },
+    {
+      "pool_address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "name": "BUFFETT / BRK.Bx",
+      "dex_id": "pumpswap",
+      "base_token_address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 32806.3995,
+      "volume_usd_h24": 5696534.48751729,
+      "txns_h24": 80411,
+      "buyers_h24": 9403,
+      "age_hours": 5.223668038333333
+    },
+    {
+      "pool_address": "0xd42a491087a15e5afd51feb3606066cc152d2b09",
+      "name": "CASHCAT / WETH 0.3%",
+      "dex_id": "uniswap-v3-robinhood",
+      "base_token_address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 830019.0827,
+      "volume_usd_h24": 2164401.60250097,
+      "txns_h24": 10204,
+      "buyers_h24": 675,
+      "age_hours": 3680.6836680383335
+    },
+    {
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 635153.2104,
+      "volume_usd_h24": 10343975.2658632,
+      "txns_h24": 79318,
+      "buyers_h24": 9868,
+      "age_hours": 1346.5870013716667
+    },
+    {
+      "pool_address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "name": "Warren / BRK.Bx",
+      "dex_id": "raydium",
+      "base_token_address": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 134623.4234,
+      "volume_usd_h24": 4756398.77725523,
+      "txns_h24": 70393,
+      "buyers_h24": 10474,
+      "age_hours": 5.032834705
+    },
+    {
+      "pool_address": "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269",
+      "name": "PONS / USDG 0.3%",
+      "dex_id": "ramses-v3-robinhood",
+      "base_token_address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 533768.7754,
+      "volume_usd_h24": 3180628.49990955,
+      "txns_h24": 10823,
+      "buyers_h24": 665,
+      "age_hours": 2712.761445816111
+    },
+    {
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "dex_id": "meteora",
+      "base_token_address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "holder_concentration",
+          "message": "Top 10 holders control 88.0% of supply (limit 50%)."
+        }
+      ],
+      "liquidity_usd": 3723350.5914,
+      "volume_usd_h24": 9442011.48627368,
+      "txns_h24": 24476,
+      "buyers_h24": 1330,
+      "age_hours": 16389.42922359389
+    },
+    {
+      "pool_address": "0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
+      "name": "FIGHT / USDT 0.007%",
+      "dex_id": "pancakeswap-infinity-clmm",
+      "base_token_address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 1542431.5252,
+      "volume_usd_h24": 87106266.5255806,
+      "txns_h24": 194667,
+      "buyers_h24": 1909,
+      "age_hours": 7535.232834705
+    },
+    {
+      "pool_address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "name": "BUFFETTCOIN / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 15881.0805,
+      "volume_usd_h24": 4534806.91901482,
+      "txns_h24": 77216,
+      "buyers_h24": 8108,
+      "age_hours": 5.287001371666666
+    },
+    {
+      "pool_address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "name": "BRK.Bx / SOL",
+      "dex_id": "meteora",
+      "base_token_address": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "holder_concentration",
+          "message": "Top 10 holders control 94.8% of supply (limit 50%)."
+        }
+      ],
+      "liquidity_usd": 339505.1444,
+      "volume_usd_h24": 8951962.83065297,
+      "txns_h24": 130800,
+      "buyers_h24": 8610,
+      "age_hours": 2073.0961680383334
+    },
+    {
+      "pool_address": "0x26deb24a2623cf54452ab5183e2c34551831d54d",
+      "name": "EVAA / USDT 0.01%",
+      "dex_id": "pancakeswap-v3-bsc",
+      "base_token_address": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 484672.9445,
+      "volume_usd_h24": 11565097.8886477,
+      "txns_h24": 150128,
+      "buyers_h24": 3794,
+      "age_hours": 10219.265056927223
+    },
+    {
+      "pool_address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "dex_id": "meteora",
+      "base_token_address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 383176.7674,
+      "volume_usd_h24": 6738742.71826978,
+      "txns_h24": 87341,
+      "buyers_h24": 9870,
+      "age_hours": 2681.467556927222
+    },
+    {
+      "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "dex_id": "raydium",
+      "base_token_address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "verdict": "PASS",
+      "reasons": [],
+      "liquidity_usd": 2651093.8922,
+      "volume_usd_h24": 1745125.84193535,
+      "txns_h24": 15047,
+      "buyers_h24": 2025,
+      "age_hours": 5164.274779149444
+    },
+    {
+      "pool_address": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+      "name": "ARK / USDT",
+      "dex_id": "pancakeswap_v2",
+      "base_token_address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 58336956.2408,
+      "volume_usd_h24": 5640037.58057815,
+      "txns_h24": 62304,
+      "buyers_h24": 10650,
+      "age_hours": 11105.057279149445
+    },
+    {
+      "pool_address": "0xa70fc67c9f69da90b63a0e4c05d229954574e313",
+      "name": "CASHCAT / WETH 1%",
+      "dex_id": "uniswap-v3-robinhood",
+      "base_token_address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        }
+      ],
+      "liquidity_usd": 893391.2138,
+      "volume_usd_h24": 259698.188532093,
+      "txns_h24": 1854,
+      "buyers_h24": 234,
+      "age_hours": 3741.315056927222
+    }
+  ]
+}

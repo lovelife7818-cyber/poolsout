@@ -1,0 +1,554 @@
+{
+  "generated_at": "2026-12-02T04:19:18.885833+00:00",
+  "network": "solana",
+  "pools": [
+    {
+      "pool_address": "GVVjgi3CDjbFTvSKTKMSyjLFnTjbsrnty6eCeb9JMTor",
+      "name": "TOM / SOL",
+      "dex_id": "letsbonk-fun",
+      "base_token_address": "B9gWYvYbDVJAXj1Wc6Fti77u5WJ5mGYYF1vgBfCpbonk",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,914, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 9 transactions in the last 24h (6 buys / 3 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 6 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2914.10336104342,
+      "volume_usd_h24": 923.4794475683,
+      "txns_h24": 9,
+      "buyers_h24": 6,
+      "age_hours": 0.0035793980555555555
+    },
+    {
+      "pool_address": "BFRSkd4UepzZa77irzokXt2yCzUteBVMcEGUUhQHtEM6",
+      "name": "FART / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "GYFcPTGqLrdSwtKtHCdm4tCZ2KbvUXinNZavvvSZpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,682, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (0 buys / 1 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 0 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1681.90765456758,
+      "volume_usd_h24": 93.3315871409,
+      "txns_h24": 1,
+      "buyers_h24": 0,
+      "age_hours": 0.005246064722222223
+    },
+    {
+      "pool_address": "CsG6WWyvQrMoRRKb3tunYA71w9PesUqxTByvfSbRgWXa",
+      "name": "FERSPE / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "FYkqbusQYxrFkAutSYonwnNRnEgfNULmQrkz9Xk1pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,900, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 3 transactions in the last 24h (2 buys / 1 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1900.44608932456,
+      "volume_usd_h24": 9.995880119,
+      "txns_h24": 3,
+      "buyers_h24": 2,
+      "age_hours": 0.005801620277777779
+    },
+    {
+      "pool_address": "9tLHZCfprNEdaLKJek1bxshPRsaR6kuscXTxhQZS6b63",
+      "name": "HIPPO / AMZNx",
+      "dex_id": "pump-fun",
+      "base_token_address": "BLGC9hQQhQoMc2oWfWT7h2sSDFyD5yFG9iPqLfrZpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,425, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2424.97910453445,
+      "volume_usd_h24": 7.1524750673,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.005801620277777779
+    },
+    {
+      "pool_address": "CkVzxudiqjHfzmmqNNmj37ra4XynF4ERDre3uCg31J5X",
+      "name": "Dog Think / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "GKgUXXk3QY9Xa5KjvyreqMdJf1wpsMWXBHXU2uN5pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,616, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 9 transactions in the last 24h (6 buys / 3 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1616.4537,
+      "volume_usd_h24": 42.5287379553,
+      "txns_h24": 9,
+      "buyers_h24": 3,
+      "age_hours": 0.007190509166666667
+    },
+    {
+      "pool_address": "7o8nDYdDS17K13jBTpyyBCYxJBD9esgZqzGKb4cGq9or",
+      "name": "FOMOCAT / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "GTSBCsx1CsrGGWqsNg3ciFiZuoB3GCtoRGZNjYVgpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,693, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 13 transactions in the last 24h (8 buys / 5 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1693.0643,
+      "volume_usd_h24": 65.1646980343,
+      "txns_h24": 13,
+      "buyers_h24": 3,
+      "age_hours": 0.007190509166666667
+    },
+    {
+      "pool_address": "GzqY5MjenwpE2BGtkFWNL7dosfVqj56i6MsFZpCYS3gE",
+      "name": "COOPER / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "B4athbrW57TmxXx5xRhcBZAkPFvnQGH6F1aoHXt8Fsyz",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,649, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1649.3076,
+      "volume_usd_h24": 4.3622149819,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.008579398055555555
+    },
+    {
+      "pool_address": "CU6q3NQDnH38H95nNeSnkuZea7h9hdZT24VasrCopriY",
+      "name": "SIPS / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "HA35uWBBXtppetz5mpjv6i4QHFHUc7LApsNG5t8Rpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $932, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 932.2455,
+      "volume_usd_h24": 173.782108013,
+      "txns_h24": 44,
+      "buyers_h24": 15,
+      "age_hours": 0.008857175833333333
+    },
+    {
+      "pool_address": "DwFSrSnrMYv8cD1BpT4iPpYvujRZvTbfVZJ7jVqNbH8u",
+      "name": "LMAO / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "4L9zJQAm3XttAhh6DBwhyxD3y2XDE3t9pMFewgdCpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,376, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 8 transactions in the last 24h (5 buys / 3 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1376.1044,
+      "volume_usd_h24": 20.7336788852,
+      "txns_h24": 8,
+      "buyers_h24": 2,
+      "age_hours": 0.008857175833333333
+    },
+    {
+      "pool_address": "8rBBoEmxqScxfpDhGMLwGcd93nU3dcpsActtgrpV9qiy",
+      "name": "MATTIA / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "28PGSR1yVxbZr5tpqmwY99kjiFpQaXPGe5s3rDJTpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,963, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 22 transactions in the last 24h (13 buys / 9 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 5 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2962.9626,
+      "volume_usd_h24": 62.7879892917,
+      "txns_h24": 22,
+      "buyers_h24": 5,
+      "age_hours": 0.009968286944444444
+    },
+    {
+      "pool_address": "CFbFSBovd33Q9BbbbqofsLNXdWir5stmbm6tSqWCxfhi",
+      "name": "AOC / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "7eaFEkEQzTAFvZkWKmi7LAnGhFak6MbS12MSSLR5pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,222, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 2222.4915,
+      "volume_usd_h24": 4199.8617651441,
+      "txns_h24": 110,
+      "buyers_h24": 40,
+      "age_hours": 0.011079398055555556
+    },
+    {
+      "pool_address": "9KLU5sVn3LfWQWc97UnFHGkmDWon4b8k138e7t2Rczst",
+      "name": "BUFFET / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "7g3TZ21a3SEpnAwaK9f2WaGP82tb6S19EsiqnibEpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $0, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 0.0,
+      "volume_usd_h24": 6180.1888857817,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.011357175833333333
+    },
+    {
+      "pool_address": "9rx9uYVmasatYBVz5NhE564TYzmiua97WHxqBz1URMQb",
+      "name": "BUFFET / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "7g3TZ21a3SEpnAwaK9f2WaGP82tb6S19EsiqnibEpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 35895.1717,
+      "volume_usd_h24": 61987.474869073,
+      "txns_h24": 38,
+      "buyers_h24": 28,
+      "age_hours": 0.011357175833333333
+    },
+    {
+      "pool_address": "3KzD2gbD6yrrptdN9Yd6KkgvmEuExMHeesAkJxSYFdjJ",
+      "name": "LMAO / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "58T9H7X8DPtr2xhKr89qqYvGYixophBnJj4VfNE7pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,281, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 1280.5446,
+      "volume_usd_h24": 632.3440998171,
+      "txns_h24": 78,
+      "buyers_h24": 14,
+      "age_hours": 0.012746064722222221
+    },
+    {
+      "pool_address": "Gb4t21FmpfNP9XLxgvWHYwNPLorM9gV5tXDmDryVHGUh",
+      "name": "$CHIP / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "7Mqm8PoxPHuL6HZTCoYCFWrqDpbgKbqbcfyEDgTCpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,357, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 11 transactions in the last 24h (7 buys / 4 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1357.426,
+      "volume_usd_h24": 51.9276009286,
+      "txns_h24": 11,
+      "buyers_h24": 3,
+      "age_hours": 0.012746064722222221
+    },
+    {
+      "pool_address": "FBz1bRnCUBDsaiCL5Cfep6NdWZvCGT9sWvGziWaGimVF",
+      "name": "FALL / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "2AYHx7tN9X9F466wyHrUYk6pbkDcmvjCBCykf9Yupump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,393, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 3 transactions in the last 24h (1 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1393.4914,
+      "volume_usd_h24": 8.596865616,
+      "txns_h24": 3,
+      "buyers_h24": 1,
+      "age_hours": 0.012746064722222221
+    },
+    {
+      "pool_address": "FyNeGpf6gfj9sLo9N2ibabs7xCU3AwyHNY1c28YrzNo2",
+      "name": "NEEGYADOLF / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "EZkcY5wmZJtHgjyFMfUVeWZ3eM2JNBVnXxxiS1wgpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $122, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 9 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 122.4543,
+      "volume_usd_h24": 124.6817544883,
+      "txns_h24": 73,
+      "buyers_h24": 9,
+      "age_hours": 0.013301620277777777
+    },
+    {
+      "pool_address": "HPtGbA8zxNnpGiABaNF5baCAWrSwVb9zD52JsF3JBVRk",
+      "name": "batoff / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "BcBgJhMF836vGS4Vebs8eNCPU7WnKXLbrAusywpXbonk",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,474, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 2473.5723,
+      "volume_usd_h24": 1784.1027011342,
+      "txns_h24": 43,
+      "buyers_h24": 21,
+      "age_hours": 0.01413495361111111
+    },
+    {
+      "pool_address": "2pLsQZHXB9KWBMSFm1Dt3KFtBCTaRJxNeeJuh8YWZZoH",
+      "name": "Dog Think / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "9sta3mjg3PbUyazqXkSX6bH79i47NuyM8rrqf1Uapump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,994, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 5 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2994.2996,
+      "volume_usd_h24": 71.2144847132,
+      "txns_h24": 26,
+      "buyers_h24": 5,
+      "age_hours": 0.014968286944444444
+    },
+    {
+      "pool_address": "2AhuiS3SRoyUm44iBgsmZkXSpx3cKrd2pjf7MY3rp6oa",
+      "name": "PUSH ME / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "8jukJL29MZ78wXKczdD2W8AKQsTN1dTzzEEuNQRtpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,877, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 5 transactions in the last 24h (3 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1876.7234,
+      "volume_usd_h24": 84.6455770858,
+      "txns_h24": 5,
+      "buyers_h24": 3,
+      "age_hours": 0.015246064722222221
+    }
+  ]
+}

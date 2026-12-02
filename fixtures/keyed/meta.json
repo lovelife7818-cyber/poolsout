@@ -1,0 +1,6 @@
+{
+ "fetched_at": "2026-12-02T04:20:46.537738+00:00",
+ "source": "GET /onchain/pools/megafilter?network_ids=solana&min_reserve_in_usd=10000 (CoinGecko Pro API, Analyst key via Secure Vault transport; page filtered client-side to solana_ ids \u2014 the endpoint ignores network_ids)",
+ "note": "Keyed recording: full token-info payloads are included, so verdicts exercise the authority/holder rules for real. Pools selected: first PASS by reserve, first FLAG with a token-level reason, largest remaining pool.",
+ "pool_count_recorded": 2
+}

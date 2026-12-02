@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoolScout — Solana new-pool screening</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+          margin: 0; background: #f6f7f9; color: #1c2333; }
+  .wrap { margin: 0 auto; max-width: 1120px; padding: 1.5rem 1rem 2.5rem; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1rem;
+            border-bottom: 3px solid #1c2333; padding-bottom: .6rem; }
+  h1 { font-size: 1.45rem; margin: 0; }
+  .stamp { color: #5b6478; font-size: .9rem; }
+  .stats { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1rem 0; }
+  .stat { background: #fff; border: 1px solid #dfe3ea; border-radius: .6rem;
+           padding: .55rem .9rem; min-width: 8.5rem; }
+  .stat .n { font-size: 1.35rem; font-weight: 700; line-height: 1.1; }
+  .stat .l { color: #5b6478; font-size: .8rem; text-transform: uppercase;
+              letter-spacing: .04em; }
+  .stat.pass .n { color: #1a7f37; } .stat.flag .n { color: #b42318; }
+  table { border-collapse: collapse; width: 100%; background: #fff;
+           border: 1px solid #dfe3ea; border-radius: .6rem; overflow: hidden; }
+  th { background: #eef1f6; text-align: left; font-size: .82rem;
+        text-transform: uppercase; letter-spacing: .03em; color: #39415a; }
+  th, td { padding: .55rem .6rem; border-bottom: 1px solid #e6e9ef; vertical-align: top; }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  th.num { text-align: right; }
+  .badge { display: inline-block; padding: .18rem .55rem; border-radius: 999px;
+            color: #fff; font-weight: 700; font-size: .8rem; letter-spacing: .02em; }
+  .badge.pass { background: #1a7f37; } .badge.flag { background: #b42318; }
+  small { color: #5b6478; word-break: break-all; }
+  .seen { color: #7a4b00; font-size: .82rem; }
+  ul { margin: 0; padding-left: 1.05rem; }
+  li { margin: .12rem 0; }
+  footer { margin-top: 1.4rem; color: #5b6478; font-size: .88rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>PoolScout — Solana new-pool screening</h1>
+  <span class="stamp">Generated 2026-12-02 04:20 UTC</span>
+</header>
+<div class="stats">
+  <div class="stat"><div class="n">8</div><div class="l">Pools screened</div></div>
+  <div class="stat pass"><div class="n">6</div><div class="l">Passed</div></div>
+  <div class="stat flag"><div class="n">2</div><div class="l">Flagged</div></div>
+</div>
+<p>Every verdict cites the data behind it. · 8 pools screened before (see ↻ notes)</p>
+<table>
+<thead><tr><th>Verdict</th><th>Pool</th><th class="num">Liquidity</th><th class="num">Age</th><th class="num">24h txns</th><th class="num">24h volume</th><th>Reasons</th></tr></thead>
+<tbody>
+<tr><td><span class="badge pass">PASS</span></td><td><strong>USELESS / SOL</strong> · raydium<br><small>Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$2,651,958</td><td class='num'>5164.3h</td><td class='num'>15049</td><td class='num'>$1,745,226</td><td>—</td></tr><tr><td><span class="badge pass">PASS</span></td><td><strong>CLAUDIA / SOL</strong> · pumpswap<br><small>Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$638,902</td><td class='num'>1346.6h</td><td class='num'>79358</td><td class='num'>$10,347,196</td><td>—</td></tr><tr><td><span class="badge pass">PASS</span></td><td><strong>STONK / SOL</strong> · meteora<br><small>zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$382,952</td><td class='num'>2681.5h</td><td class='num'>87358</td><td class='num'>$6,741,028</td><td>—</td></tr><tr><td><span class="badge pass">PASS</span></td><td><strong>Warren / BRK.Bx</strong> · raydium<br><small>3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$134,158</td><td class='num'>5.0h</td><td class='num'>70451</td><td class='num'>$4,766,620</td><td>—</td></tr><tr><td><span class="badge pass">PASS</span></td><td><strong>BUFFETT / BRK.Bx</strong> · pumpswap<br><small>HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$32,662</td><td class='num'>5.2h</td><td class='num'>80418</td><td class='num'>$5,696,646</td><td>—</td></tr><tr><td><span class="badge pass">PASS</span></td><td><strong>BUFFETTCOIN / SOL</strong> · pumpswap<br><small>BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi</small><br><span class="seen">↻ seen before (last verdict PASS, 2026-12-02 04:19 UTC)</span></td><td class='num'>$15,891</td><td class='num'>5.3h</td><td class='num'>77219</td><td class='num'>$4,534,823</td><td>—</td></tr><tr><td><span class="badge flag">FLAG</span></td><td><strong>TRUMP / USDC</strong> · meteora<br><small>3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9</small><br><span class="seen">↻ seen before (last verdict FLAG, 2026-12-02 04:19 UTC)</span></td><td class='num'>$3,718,152</td><td class='num'>16389.4h</td><td class='num'>24482</td><td class='num'>$9,445,031</td><td><ul><li>Top 10 holders control 88.0% of supply (limit 50%).</li></ul></td></tr><tr><td><span class="badge flag">FLAG</span></td><td><strong>BRK.Bx / SOL</strong> · meteora<br><small>Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers</small><br><span class="seen">↻ seen before (last verdict FLAG, 2026-12-02 04:19 UTC)</span></td><td class='num'>$338,528</td><td class='num'>2073.1h</td><td class='num'>130819</td><td class='num'>$8,957,017</td><td><ul><li>Top 10 holders control 94.8% of supply (limit 50%).</li></ul></td></tr>
+</tbody>
+</table>
+<footer>Data by CoinGecko API. Screening only — not financial advice. PoolScout never trades.</footer>
+</div>
+</body>
+</html>

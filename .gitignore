@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+out/
+poolsout_history.sqlite3
+*.sqlite3
+demo/frames/
+.venv/

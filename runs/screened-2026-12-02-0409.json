@@ -1,0 +1,638 @@
+{
+  "generated_at": "2026-12-02T04:09:34.453300+00:00",
+  "network": "solana",
+  "pools": [
+    {
+      "pool_address": "BA35fNMidm12mxNHYZ37Sv6uMPjXiFtE9wXJPJhnXHoU",
+      "name": "$TOKE / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "8rNTz8gYrjNuNqLkBJo9a4S7RKEtjSver68A3UPCpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 2 transactions in the last 24h (2 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": null,
+      "volume_usd_h24": 6.4126556184,
+      "txns_h24": 2,
+      "buyers_h24": 2,
+      "age_hours": 0.012348138888888888
+    },
+    {
+      "pool_address": "BB3tjT2PYRzi11PP9D7NNBc9dErxK8WyotbyJ74zmpo1",
+      "name": "$ / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "3Jkp9PcxWNv9bB7fDB72FJGgYR9ap1sLRmVg62Njpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,614, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1613.78643785379,
+      "volume_usd_h24": 7.1499021384,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.012903694444444443
+    },
+    {
+      "pool_address": "nmDbML6iqg4KnV4VytHxL9J9TC5BCxUMuZwhkahYi2d",
+      "name": "UNSEEN2 / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "9wUpjcEJpMgxMRYMM3dZeR511Jz98KEGD1K77vZ4pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,962, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 5 transactions in the last 24h (3 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1962.46361510756,
+      "volume_usd_h24": 59.4397826205,
+      "txns_h24": 5,
+      "buyers_h24": 1,
+      "age_hours": 0.014014805555555555
+    },
+    {
+      "pool_address": "3bcdZ119myZUGtAdspyqU35b9E17tDmbSGwjcrg3ZubH",
+      "name": "APPLE / SOL",
+      "dex_id": "meteora-damm-v2",
+      "base_token_address": "HG5imgA9mCShdg5KwJxx11KpoeknMneB1SPDo4dVRuyj",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 4 transactions in the last 24h (3 buys / 1 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1.83364177329296,
+      "volume_usd_h24": 91.8253249987,
+      "txns_h24": 4,
+      "buyers_h24": 3,
+      "age_hours": 0.01457036111111111
+    },
+    {
+      "pool_address": "3hMWnvfWfJx1q9wFxdaQi8iQdpU19mAAsu4r6oTShZKz",
+      "name": "horndog / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "9uX5k6TDsntyWqHsYpCkXaby6dng1ff4rcdv1Mh1pump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,193, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (0 buys / 1 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 0 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1193.30318601112,
+      "volume_usd_h24": 1.822473452,
+      "txns_h24": 1,
+      "buyers_h24": 0,
+      "age_hours": 0.01457036111111111
+    },
+    {
+      "pool_address": "ARnPuFVSJAGdkLY3BqhbM6KfH9WXMShqX3iu8RpyAMiN",
+      "name": "BONFIRE / SOL",
+      "dex_id": "meteora-dbc",
+      "base_token_address": "2Hq9bna7jLVVepquC6VLptVjUFifYb5oheaBShh2h5an",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 6 transactions in the last 24h (6 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 6 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 29218.05,
+      "volume_usd_h24": 1225.3041656444,
+      "txns_h24": 6,
+      "buyers_h24": 6,
+      "age_hours": 0.014848138888888888
+    },
+    {
+      "pool_address": "FnBVWonwizaWsuaP4LHne4JQZwCJEA6wh8ug8J7MhH1M",
+      "name": "BUFF / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "5krnRwSsQMMP1WGHrV37fyRpmR3vxr3zfrUWea1hpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,772, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 3 transactions in the last 24h (2 buys / 1 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1772.265,
+      "volume_usd_h24": 115.3586439143,
+      "txns_h24": 3,
+      "buyers_h24": 2,
+      "age_hours": 0.014848138888888888
+    },
+    {
+      "pool_address": "G4mXyWRcPYHQ63YyGKAexd47Zw617iSi1XqH5QgNhL77",
+      "name": "memecoin / Bonk",
+      "dex_id": "letsbonk-fun",
+      "base_token_address": "7cywDYmV6pAjyUit1kY4z2n6qxHCtARUdi3Vd9M8bonk",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $3,424, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 3424.454,
+      "volume_usd_h24": 1058.0147259635,
+      "txns_h24": 25,
+      "buyers_h24": 11,
+      "age_hours": 0.015125916666666666
+    },
+    {
+      "pool_address": "8DBdfawPUvnuatRUsicorr7ABd88me36boVwrSE6QsXM",
+      "name": "Dong / SOL",
+      "dex_id": "letsbonk-fun",
+      "base_token_address": "BwkQWiVH3QM4DARKGKotBXJ5Lghxeq1V9WdAxrcEbonk",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $3,147, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 3147.4268,
+      "volume_usd_h24": 1408.3808683956,
+      "txns_h24": 28,
+      "buyers_h24": 17,
+      "age_hours": 0.01595925
+    },
+    {
+      "pool_address": "AqUp7q9Ceu3L2MQ7RyrmzSG3WDiVVBHdpHJnUdkY47Ju",
+      "name": "dogbaton / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "CeAw8Yx55NDihZwphzxxfXLyojHHRpS3rJM5iw9zpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,859, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 11 transactions in the last 24h (8 buys / 3 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 8 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1858.552,
+      "volume_usd_h24": 295.9308973005,
+      "txns_h24": 11,
+      "buyers_h24": 8,
+      "age_hours": 0.017903694444444444
+    },
+    {
+      "pool_address": "6PL9iWV3EMkEj9QTJsxHTM52d2WKRMrpDeLEafFgDSXW",
+      "name": "APPLE / SOL",
+      "dex_id": "meteora-damm-v2",
+      "base_token_address": "jdTtATJm2vfV6CTrkF7eEbvEhy6tGFkiKG8TfC9LMwc",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 8 transactions in the last 24h (6 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 6 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 0.853569008892395,
+      "volume_usd_h24": 1.4636698938,
+      "txns_h24": 8,
+      "buyers_h24": 6,
+      "age_hours": 0.018737027777777776
+    },
+    {
+      "pool_address": "BkA8EnLD2uM5zKUjhwn6qJQM15nVMgNTmSbTvoZKo8zc",
+      "name": "APPLE / SOL",
+      "dex_id": "pumpswap",
+      "base_token_address": "jdTtATJm2vfV6CTrkF7eEbvEhy6tGFkiKG8TfC9LMwc",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 15174.7501,
+      "volume_usd_h24": 10542.3754423595,
+      "txns_h24": 92,
+      "buyers_h24": 52,
+      "age_hours": 0.018737027777777776
+    },
+    {
+      "pool_address": "GqJGMymJsjKALzsCSLV5Gk8UZuwJZ8QZKNSiPT4BvzRv",
+      "name": "APPLE / SOL",
+      "dex_id": "meteora-dbc",
+      "base_token_address": "jdTtATJm2vfV6CTrkF7eEbvEhy6tGFkiKG8TfC9LMwc",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $0, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 0.0,
+      "volume_usd_h24": 0.006515213723,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.018737027777777776
+    },
+    {
+      "pool_address": "35qXQyjXsD3iRQAU27Qjd3iPGVMzEXDFtXao3CiiCrgd",
+      "name": "APPLE / SOL",
+      "dex_id": "meteora-dbc",
+      "base_token_address": "HG5imgA9mCShdg5KwJxx11KpoeknMneB1SPDo4dVRuyj",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $0, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 22 transactions in the last 24h (14 buys / 8 sells; minimum 25)."
+        }
+      ],
+      "liquidity_usd": 0.0,
+      "volume_usd_h24": 965.4550492197,
+      "txns_h24": 22,
+      "buyers_h24": 12,
+      "age_hours": 0.020125916666666667
+    },
+    {
+      "pool_address": "6U7sgcpFSipN92GJouWScE1SadrUdGD58qnPQFpeNPTS",
+      "name": "KNOB / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "2fDCt29Ea9DHrGs3WJKTn8GCbWidvTC1gNbG8gPjpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,618, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 1 transaction in the last 24h (1 buys / 0 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 1 unique buyer in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1618.19605631761,
+      "volume_usd_h24": 12.8971313601,
+      "txns_h24": 1,
+      "buyers_h24": 1,
+      "age_hours": 0.021514805555555554
+    },
+    {
+      "pool_address": "9vKPDDLgbyZkm81HLdQDUnAWhLUmwP1sfBeb7cgN3T7F",
+      "name": "HOOMAN / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "2ZBhW2LJJ5o5pyM1P16U9scbWFChxfFz4g1P4oCZgdsn",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,643, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 6 transactions in the last 24h (4 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 4 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1642.77633934638,
+      "volume_usd_h24": 39.8461405056,
+      "txns_h24": 6,
+      "buyers_h24": 4,
+      "age_hours": 0.021514805555555554
+    },
+    {
+      "pool_address": "5BwJLrHDMCeuqwijaCv9YrX2wuJpQCL9upazxep8dD9K",
+      "name": "Ttt / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "3t8AfAa2a5VqzWhdGb8aHattDEzLxXtxYbVLekEUpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $1,618, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 7 transactions in the last 24h (5 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 3 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 1618.1589,
+      "volume_usd_h24": 23.5619001778,
+      "txns_h24": 7,
+      "buyers_h24": 3,
+      "age_hours": 0.022625916666666666
+    },
+    {
+      "pool_address": "5EPzxHGoXar7TgknXxXyegpYZfrze9LBJcxP9vLfqqy9",
+      "name": "iNu / AAPLx",
+      "dex_id": "pump-fun",
+      "base_token_address": "5thmv4FAnSfLVeAFznqNBCCJKd5p3QeP7nmzbfhYQKcv",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,810, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 6 transactions in the last 24h (3 buys / 3 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2809.9731,
+      "volume_usd_h24": 628.9502412837,
+      "txns_h24": 6,
+      "buyers_h24": 2,
+      "age_hours": 0.02318147222222222
+    },
+    {
+      "pool_address": "67xrfkguKdKqxvh988uiznbM8Hw89AnJPKGvG3xMoBrV",
+      "name": "Bat / Bonk",
+      "dex_id": "letsbonk-fun",
+      "base_token_address": "6nViwupGVU2zqAjVZJZH5XJb9sR6PoQJpymWK3u7wpZQ",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $2,525, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        },
+        {
+          "rule_id": "low_activity",
+          "message": "Only 5 transactions in the last 24h (3 buys / 2 sells; minimum 25)."
+        },
+        {
+          "rule_id": "few_buyers",
+          "message": "Only 2 unique buyers in the last 24h (minimum 10)."
+        }
+      ],
+      "liquidity_usd": 2525.4131,
+      "volume_usd_h24": 756.1840992841,
+      "txns_h24": 5,
+      "buyers_h24": 2,
+      "age_hours": 0.024014805555555557
+    },
+    {
+      "pool_address": "G8AmZFGf9nzbPQzUktk2NaUVQe5M8yk2BnEGoTW5XGH9",
+      "name": "GIGACAT / SOL",
+      "dex_id": "pump-fun",
+      "base_token_address": "6aYektCBqVq8mEUEbv57xendxiqBhs73vfccBxaLpump",
+      "verdict": "FLAG",
+      "reasons": [
+        {
+          "rule_id": "token_info_unavailable",
+          "message": "Token info could not be retrieved, so mint/freeze authority and holder concentration are unverified."
+        },
+        {
+          "rule_id": "low_liquidity",
+          "message": "Liquidity is $443, below the $10,000 minimum."
+        },
+        {
+          "rule_id": "pool_too_young",
+          "message": "Pool is only 0.0h old (minimum 2h of history before a pass)."
+        }
+      ],
+      "liquidity_usd": 442.9683,
+      "volume_usd_h24": 549.722904643,
+      "txns_h24": 93,
+      "buyers_h24": 14,
+      "age_hours": 0.024570361111111112
+    }
+  ]
+}

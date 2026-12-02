@@ -1,0 +1,32 @@
+{
+  "5JgQMkL1mo1sLxLb92fNpvTpWKvaYB2zMrZc3bKBipdu": {
+    "name": "FART / SOL",
+    "verdict": "FLAG",
+    "reason_ids": [
+      "pool_too_young",
+      "token_info_unavailable"
+    ]
+  },
+  "4LzLdkUgEyXTE7TPQugQc1qfn3bEbKxHchqKzjpB5adn": {
+    "name": "Warren / SOL",
+    "verdict": "FLAG",
+    "reason_ids": [
+      "few_buyers",
+      "low_activity",
+      "low_liquidity",
+      "pool_too_young",
+      "token_info_unavailable"
+    ]
+  },
+  "HyGi66TSZmeGp4VdvZhPybMygJcM4b3T8yjp9aFR3QYB": {
+    "name": "FART / SOL",
+    "verdict": "FLAG",
+    "reason_ids": [
+      "few_buyers",
+      "low_activity",
+      "low_liquidity",
+      "pool_too_young",
+      "token_info_unavailable"
+    ]
+  }
+}

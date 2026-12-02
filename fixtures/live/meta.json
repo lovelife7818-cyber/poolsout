@@ -1,0 +1,6 @@
+{
+  "fetched_at": "2026-12-02T04:12:10.515009+00:00",
+  "source": "GET /onchain/networks/solana/new_pools?include=base_token,quote_token (CoinGecko public base URL, keyless)",
+  "note": "Recorded live on Day 2. Token info is key-gated (401 without a key), so no token_info payloads are recorded; keyless screening flags every pool token_info_unavailable. Pools were selected as the largest, median and smallest by reserve_in_usd from the 20-pool page.",
+  "pool_count_recorded": 3
+}
